@@ -1,8 +1,8 @@
 # EXP-6---Matrix-multiplication-using-cuBLAS-in-CUDA-C-
 
-# Name:DEEPAK KUMAR V
-# Reg.No:212224240029
-# Date:30-11-2026
+# Name:kishore N
+# Reg.No:212223230106
+
 
 # Objective
 To implement matrix multiplication on the GPU using the cuBLAS library in CUDA C, and analyze the performance improvement over CPU-based matrix multiplication by leveraging GPU acceleration.
